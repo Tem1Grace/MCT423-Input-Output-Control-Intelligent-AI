@@ -148,21 +148,21 @@ The standalone source file is located at [`Arduino/arduino_button_led.ino`](Ardu
 
 ### 7.4 Arduino Screenshots
 
-**Complete circuit**
+**Complete Circuit**
 
-![Arduino Uno circuit](Screenshots/Arduino/circuit.png)
+![Arduino Circuit](Screenshots/Arduino/circuit.png)
 
-**Source code**
+**Arduino Source Code**
 
-![Arduino Uno code](Screenshots/Arduino/code.png)
+![Arduino Code](Screenshots/Arduino/code.png)
 
-**LED OFF**
+**LED OFF State**
 
-![Arduino Uno LED off](Screenshots/Arduino/led_off.png)
+![Arduino LED OFF](Screenshots/Arduino/led_off.png)
 
-**LED ON**
+**LED ON State**
 
-![Arduino Uno LED on](Screenshots/Arduino/led_on.png)
+![Arduino LED ON](Screenshots/Arduino/led_on.png)
 
 ## 8. ESP32 Implementation
 
@@ -216,21 +216,21 @@ The standalone source file is located at [`ESP32/esp32_button_led.ino`](ESP32/es
 
 ### 8.4 ESP32 Screenshots
 
-**Complete circuit**
+**Complete Circuit**
 
-![ESP32 circuit](Screenshots/ESP32/circuit.png)
+![ESP32 Circuit](Screenshots/ESP32/circuit.png)
 
-**Source code**
+**ESP32 Source Code**
 
-![ESP32 code](Screenshots/ESP32/code.png)
+![ESP32 Code](Screenshots/ESP32/code.png)
 
-**LED OFF**
+**LED OFF State**
 
-![ESP32 LED off](Screenshots/ESP32/led_off.png)
+![ESP32 LED OFF](Screenshots/ESP32/led_off.png)
 
-**LED ON**
+**LED ON State**
 
-![ESP32 LED on](Screenshots/ESP32/led_on.png)
+![ESP32 LED ON](Screenshots/ESP32/led_on.png)
 
 ## 9. Simulation and Testing
 
